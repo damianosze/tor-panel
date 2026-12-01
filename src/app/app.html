@@ -1,0 +1,32 @@
+
+<header class="topbar">
+  <a routerLink="/" class="logo">
+    <span class="logo-icon">T</span>
+    <span class="logo-text">
+      <strong>TOR</strong>
+      <small>SYSTEM WARSZTATOWY</small>
+    </span>
+  </a>
+
+  <nav class="navigation">
+    <a routerLink="/" [routerLinkActiveOptions]="{exact:true}"
+       routerLinkActive="active">Strona główna</a>
+    <a routerLink="/" fragment="wizyty">Wizyty</a>
+    <a routerLink="/" fragment="zadania">Zlecenia</a>
+    <a routerLink="/" fragment="statusy">Mechanicy</a>
+    <a routerLink="/" fragment="statusy">Raporty</a>
+  </nav>
+
+  <div class="top-actions">
+    <a routerLink="/nowa-wizyta" class="btn-primary">
+      Nowe zlecenie ↗
+    </a>
+    <a routerLink="/login" class="user-link">
+      ♙ Personel
+    </a>
+  </div>
+</header>
+
+<main>
+  <router-outlet></router-outlet>
+</main>
